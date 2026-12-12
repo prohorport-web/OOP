@@ -1,0 +1,11 @@
+MoveUp w
+MoveDown s
+MoveLeft a
+MoveRight d
+Confirm e
+Cancel c
+UseSkill f
+Save p
+Load l
+OpenMenu m
+SwitchView v
